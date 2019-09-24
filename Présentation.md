@@ -12,7 +12,9 @@ SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet 
 
 ## 1er Sprint
 Nous prévoyons pour ce premier sprint de concevoir la logique primaire du distributeur à savoir la distribution automatique lorsque la gamelle est vide.
+
 Nous réaliserons donc la brique logicielle embarquée dans le distributeur ainsi que les interfaces nécessaire pour les actionneurs / capteurs requis pour le produit.
+
 Nous devrons donc implémenter les interfaces pour :
 * Le capteur de pesage pour la gamelle
 * Un capteur/émetteur ultrason pour mesurer le taux de remplissage du réservoir
