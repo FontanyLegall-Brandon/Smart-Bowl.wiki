@@ -9,3 +9,12 @@ SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet 
 ## Architecture Logicielle
 
 ![](https://github.com/FontanyLegall-Brandon/Smart-Bowl/blob/master/Archi_logicielle.png)
+
+## 1er Sprint
+Nous prévoyons pour ce premier sprint de concevoir la logique primaire du distributeur à savoir la distribution automatique lorsque la gamelle est vide.
+Nous réaliserons donc la brique logicielle embarquée dans le distributeur ainsi que les interfaces nécessaire pour les actionneurs / capteurs requis pour le produit.
+Nous devrons donc implémenter les interfaces pour :
+* Le capteur de pesage pour la gamelle
+* Un capteur/émetteur ultrason pour mesurer le taux de remplissage du réservoir
+
+Dans les cas où le sprint serait trop court, nous pourrons par la suite intégrer un service Amazon au projet permettant de commander de manière automatique des victuailles pour l'animal une fois le réservoir vide.
