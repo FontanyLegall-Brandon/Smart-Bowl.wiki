@@ -14,4 +14,4 @@
 * Le propriétaire peut définir quand le rechargement doit se faire
 * Le SmartBowl peut automatiquement gérer la quantité de recharge en fonction des conseils vétérinaire (âge, race, régime particulier)
 * Le propriétaire peut recevoir des conseil vétérinaires
-* En tant que propriétaire, je veux pouvoir donner l'autorisation à des tiers-personnes pour s'occuper de mon chat à distance
+* En tant que propriétaire, je veux pouvoir donner l'autorisation à des tiers-personnes pour s'occuper de son animal à distance
