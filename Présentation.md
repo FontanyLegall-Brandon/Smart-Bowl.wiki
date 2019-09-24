@@ -8,7 +8,7 @@ SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet 
 
 ## Architecture Logicielle
 
-![](https://github.com/FontanyLegall-Brandon/Smart-Bowl/blob/master/Archi_logicielle.png)
+![](https://github.com/FontanyLegall-Brandon/Smart-Bowl/blob/master/misc/images/Archi_logicielle.png)
 
 ## 1er Sprint
 Nous prévoyons pour ce premier sprint de concevoir la logique primaire du distributeur à savoir la distribution automatique lorsque la gamelle est vide.
