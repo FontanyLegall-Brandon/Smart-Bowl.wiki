@@ -20,7 +20,11 @@ Nous prévoyons pour ce premier sprint de concevoir la logique primaire du distr
 Nous réaliserons donc la brique logicielle embarquée dans le distributeur ainsi que les interfaces nécessaire pour les actionneurs / capteurs requis pour le produit.
 
 Nous devrons donc implémenter les interfaces pour :
-* Le capteur de pesage pour la gamelle
+* Un capteur de pesage pour la gamelle
 * Un capteur/émetteur ultrason pour mesurer le taux de remplissage du réservoir
+* Un collier sur le chat qui permet d'identifier le chat ainsi que sa position 
+* Une caméra devant la gamelle permettant au pripriétaire de prendre son chat en photo
+* Un distributeur de croquette à quantité x
+
 
 Dans les cas où le sprint serait trop court, nous pourrons par la suite intégrer un service Amazon au projet permettant de commander de manière automatique des victuailles pour l'animal une fois le réservoir vide.
