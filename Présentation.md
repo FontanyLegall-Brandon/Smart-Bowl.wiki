@@ -1,6 +1,6 @@
 # SmartBowl 
 
-SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet de contrôler et d'ajuster l'alimentation de son animal de compagnie et ceux même lorsque le propriétaire est absent. SmartBowl pourrait aussi être utiliser pour dresser son chat, envoyer 
+SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet de contrôler et d'ajuster l'alimentation de son animal de compagnie et ceux même lorsque le propriétaire est absent. SmartBowl pourrait aussi être utiliser pour dresser son chat en utilisant des signaux sonores pour lui faire comprendre d'aller manger, avec en plus un système de deuxième réservoir avec des friandises.
 
 ## Modèle 3D
 
