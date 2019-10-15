@@ -1,6 +1,6 @@
 # SmartBowl 
 
-SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet de contrôler et d'ajuster l'alimentation de son animal de compagnie et ceux même lorsque le propriétaire est absent.
+SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet de contrôler et d'ajuster l'alimentation de son animal de compagnie et ceux même lorsque le propriétaire est absent. SmartBowl pourrait aussi être utiliser pour dresser son chat, envoyer 
 
 ## Modèle 3D
 
@@ -13,6 +13,13 @@ SmartBowl est un distributeur de nourriture intelligent et connecté. Il permet 
 ## Architecture Matérielle
 
 ![](https://github.com/FontanyLegall-Brandon/Smart-Bowl/blob/master/misc/images/Archi_materielle.png)
+
+## API 
+* Météo
+* Amazon delivery
+* Veterinary service
+* Vocal assistant (as Alexa, Google Home)
+* Twitter (tweet cat's photography)
 
 ## 1er Sprint
 Nous prévoyons pour ce premier sprint de concevoir la logique primaire du distributeur à savoir le système d'ouverture de la gamelle lorsque le chat s'approche de cette dernière.
